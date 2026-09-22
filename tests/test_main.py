@@ -19,7 +19,7 @@ def test_health_check() -> None:
 def test_create_and_get_task() -> None:
     create_response = client.post(
         "/api/v1/tasks",
-        json={"title": "Document the API"},
+        json={"title": "Documentar la API"},
     )
 
     assert create_response.status_code == 201
@@ -37,4 +37,4 @@ def test_missing_task_returns_not_found() -> None:
     response = client.get("/api/v1/tasks/999")
 
     assert response.status_code == 404
-    assert response.json()["detail"] == "Task not found"
+    assert response.json()["detail"] == "Tarea no encontrada"

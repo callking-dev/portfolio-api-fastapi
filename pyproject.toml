@@ -1,7 +1,7 @@
 [project]
 name = "portfolio-api-fastapi"
 version = "0.1.0"
-description = "A portfolio REST API built with FastAPI."
+description = "API REST de tareas para un portafolio profesional, construida con FastAPI."
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
